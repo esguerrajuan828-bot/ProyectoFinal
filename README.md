@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# M&D Lujos y Accesorios — Página web (versión local)
 
 Landing page tipo catálogo para el taller **M&D Lujos y Accesorios** (Calle 20 # 17D-69 Esquina, Belalcázar, Cali).
@@ -44,3 +45,7 @@ Todo está en `data/productos.json` (campos `"provisional": true`):
 - [ ] Logo en buena calidad (`img/logo.png`).
 - [ ] Fotos y video reales (ver `img/LEEME.md`).
 - [ ] Link de Instagram (si lo quiere en la página).
+=======
+# ProyectoFinal
+Pagina web para taller
+>>>>>>> fb3ad0c03605b2d4a3da7a6b21a1234c964ff670
