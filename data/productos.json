@@ -1,0 +1,107 @@
+{
+  "_LEEME": "Este archivo es la UNICA fuente de precios, tiempos y datos de contacto. Los valores marcados con provisional:true son de EJEMPLO y deben confirmarse con el dueño antes de publicar.",
+
+  "negocio": {
+    "nombre": "M&D Lujos y Accesorios",
+    "anioInicio": 2019,
+    "whatsapp": "573152674965",
+    "telefonos": ["3152674965"],
+    "facebook": "https://www.facebook.com/share/1DGk3if2d1/?mibextid=wwXIfr",
+    "direccion": "Calle 20 # 17D-69 Esquina, Barrio Belalcázar, Cali",
+    "horario": "Lunes a sábado: 8:00 a.m. – 6:00 p.m.",
+    "mapsQuery": "Calle 20 #17D-69, Belalcazar, Cali, Valle del Cauca, Colombia"
+  },
+
+  "productos": [
+    {
+      "id": "bumper",
+      "nombre": "Bumpers",
+      "etiqueta": "Nuestro trabajo insignia",
+      "descripcion": "Bumper delantero o trasero fabricado a la medida exacta de tu camioneta. Resistente, bien soldado y con acabado profesional.",
+      "material": "Lámina de 2.5 mm y tubería estructural",
+      "tiempo": "15 a 20 días (fabricación e instalación)",
+      "precioDesde": 1200000,
+      "provisional": true,
+      "imagen": "img/productos/bumper.jpg",
+      "alt": "Bumper fabricado por M&D instalado en una camioneta",
+      "placeholder": "Foto: Bumper instalado en camioneta",
+      "mensaje": "Hola M&D, vi su página web y quiero cotizar un BUMPER para mi camioneta."
+    },
+    {
+      "id": "parrilla",
+      "nombre": "Parrillas",
+      "etiqueta": "Más pedido",
+      "descripcion": "Parrillas y canastas para techo, firmes y bien ancladas. Ideales para viajes, trabajo y carga extra.",
+      "material": "Tubería estructural o acero inoxidable",
+      "tiempo": "1 a 5 días (fabricación e instalación)",
+      "precioDesde": 650000,
+      "provisional": true,
+      "imagen": "img/productos/parrilla.jpg",
+      "alt": "Parrilla de techo fabricada por M&D sobre una camioneta",
+      "placeholder": "Foto: Parrilla de techo instalada",
+      "mensaje": "Hola M&D, vi su página web y quiero cotizar una PARRILLA para mi camioneta."
+    },
+    {
+      "id": "estribos",
+      "nombre": "Estribos",
+      "etiqueta": "Más vendido",
+      "descripcion": "Estribos o pisaderas para subir cómodo y seguro a la camioneta. Fabricados a la medida de tu modelo.",
+      "material": "Tubería estructural, acero inoxidable o aluminio",
+      "tiempo": "1 a 5 días (fabricación e instalación)",
+      "precioDesde": 450000,
+      "provisional": true,
+      "imagen": "img/productos/estribos.jpg",
+      "alt": "Estribos laterales fabricados por M&D en una camioneta",
+      "placeholder": "Foto: Estribos instalados",
+      "mensaje": "Hola M&D, vi su página web y quiero cotizar unos ESTRIBOS para mi camioneta."
+    },
+    {
+      "id": "tiro",
+      "nombre": "Tiros de arrastre",
+      "etiqueta": "Listo en 1 día",
+      "descripcion": "Fabricamos el tiro de arrastre desde cero para remolque o tráiler. No es una pieza genérica: se hace para tu camioneta.",
+      "material": "Lámina de 2.5 mm y tubería estructural",
+      "tiempo": "1 día",
+      "precioDesde": 350000,
+      "provisional": true,
+      "imagen": "img/productos/tiro-arrastre.jpg",
+      "alt": "Tiro de arrastre fabricado desde cero por M&D",
+      "placeholder": "Foto: Tiro de arrastre terminado",
+      "mensaje": "Hola M&D, vi su página web y quiero cotizar un TIRO DE ARRASTRE para mi camioneta."
+    }
+  ],
+
+  "servicios": [
+    { "nombre": "Polarizado nano cerámica", "detalle": "Mayor bloqueo de calor, no interfiere con señales", "precioDesde": 350000, "provisional": true },
+    { "nombre": "Polarizado nano carbono", "detalle": "Buen control de calor, color estable", "precioDesde": 250000, "provisional": true },
+    { "nombre": "Luces LED", "detalle": "Instalación de luces LED", "precioDesde": 80000, "provisional": true },
+    { "nombre": "Exploradoras", "detalle": "Suministro e instalación", "precioDesde": 150000, "provisional": true },
+    { "nombre": "Cámara de reversa", "detalle": "Suministro e instalación", "precioDesde": 180000, "provisional": true },
+    { "nombre": "Sensores de reversa", "detalle": "Suministro e instalación", "precioDesde": 150000, "provisional": true },
+    { "nombre": "Alarmas", "detalle": "Suministro e instalación", "precioDesde": 200000, "provisional": true },
+    { "nombre": "Elevavidrios", "detalle": "Instalación por puerta o juego completo", "precioDesde": 250000, "provisional": true },
+    { "nombre": "Tapetes", "detalle": "Juego de tapetes a la medida", "precioDesde": 120000, "provisional": true },
+    { "nombre": "Antivuelcos", "detalle": "Fabricación a la medida para platón", "precioDesde": 900000, "provisional": true },
+    { "nombre": "Trabajos varios en metal", "detalle": "Mesas, estructuras y todo lo relacionado con metal", "precioDesde": null }
+  ],
+
+  "marcas": ["Toyota", "Chevrolet D-Max", "Ford", "Suzuki", "Mitsubishi Montero", "Isuzu Trooper"],
+
+  "marcasFormulario": [
+    "Kia",
+    "Renault",
+    "Toyota",
+    "Chevrolet",
+    "Mazda",
+    "Tesla",
+    "Suzuki",
+    "Nissan",
+    "Hyundai",
+    "Volkswagen",
+    "BYD",
+    "Ford",
+    "Foton",
+    "Chery",
+    "MG"
+  ]
+}

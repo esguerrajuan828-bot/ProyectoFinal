@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Panel de cotizaciones | M&amp;D Lujos y Accesorios</title>
+  <link rel="icon" type="image/jpeg" href="img/isotipo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Volver a la página pública">
+        <img class="logo-iso" src="img/isotipo.jpg" alt="Escudo M&amp;D">
+        <span class="logo-text">
+          <span class="logo-mark">M<span>&amp;</span>D</span>
+          <span class="logo-sub">Panel de cotizaciones</span>
+        </span>
+      </a>
+      <div class="admin-header-actions">
+        <a class="btn btn-outline-light btn-sm" href="index.html">Ver página</a>
+        <button class="btn btn-yellow btn-sm" id="btnSalir" type="button" hidden>Salir</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-main">
+
+    <!-- ===== Ingreso con clave ===== -->
+    <section class="login-card" id="loginView" aria-labelledby="login-titulo">
+      <img class="login-logo" src="img/logo-horizontal.jpg" alt="M&amp;D Lujos y Accesorios">
+      <h1 id="login-titulo">Ingreso del taller</h1>
+      <p>Escriba la clave para ver las cotizaciones.</p>
+      <form id="loginForm" class="admin-form">
+        <label for="clave">Clave</label>
+        <input type="password" id="clave" autocomplete="current-password" required>
+        <p class="form-error" id="loginError" role="alert" hidden>Clave incorrecta. Intente de nuevo.</p>
+        <button class="btn btn-yellow btn-lg btn-block" type="submit">Entrar</button>
+      </form>
+      <p class="login-note">Nota: esta clave solo es una protección simple para la versión local; no es seguridad real.</p>
+    </section>
+
+    <!-- ===== Panel ===== -->
+    <section id="panelView" hidden aria-labelledby="panel-titulo">
+      <div class="panel-top">
+        <h1 id="panel-titulo">Cotizaciones</h1>
+        <button class="btn btn-wa" type="button" id="btnNueva">+ Registrar cotización</button>
+      </div>
+
+      <!-- Resumen por estado (también sirve como filtro) -->
+      <div class="stats" id="stats" role="group" aria-label="Filtrar por estado">
+        <button type="button" class="stat is-active" data-filtro="Todas"><span class="stat-num" id="cTodas">0</span> Todas</button>
+        <button type="button" class="stat stat-pend" data-filtro="Pendiente"><span class="stat-num" id="cPendiente">0</span> Pendientes</button>
+        <button type="button" class="stat stat-cont" data-filtro="Contactado"><span class="stat-num" id="cContactado">0</span> Contactados</button>
+        <button type="button" class="stat stat-cerr" data-filtro="Cerrado"><span class="stat-num" id="cCerrado">0</span> Cerrados</button>
+      </div>
+
+      <div class="search-row">
+        <label for="buscar" class="sr-only">Buscar</label>
+        <input type="search" id="buscar" placeholder="Buscar por nombre, vehículo, producto o ciudad…">
+      </div>
+
+      <!-- Formulario para registrar cotizaciones que llegan por Marketplace, llamada, etc. -->
+      <form class="admin-form new-form" id="nuevaForm" hidden>
+        <h2>Registrar cotización</h2>
+        <p>Use esto para anotar clientes que llegaron por Marketplace, llamada, WhatsApp o en el taller.</p>
+        <div class="new-grid">
+          <div><label for="nNombre">Nombre</label><input id="nNombre" name="nombre" required></div>
+          <div><label for="nMarca">Marca</label><select id="nMarca" name="marca" required><option value="">Elija</option></select></div>
+          <div><label for="nModelo">Modelo y año</label><input id="nModelo" name="modelo" required></div>
+          <div><label for="nProducto">Producto</label><select id="nProducto" name="producto" required><option value="">Elija</option></select></div>
+          <div><label for="nCiudad">Ciudad</label><input id="nCiudad" name="ciudad" value="Cali" required></div>
+          <div>
+            <label for="nOrigen">¿Por dónde llegó?</label>
+            <select id="nOrigen" name="origen">
+              <option>Facebook Marketplace</option>
+              <option>WhatsApp</option>
+              <option>Llamada</option>
+              <option>En el taller</option>
+              <option>Recomendación</option>
+              <option>Página web</option>
+            </select>
+          </div>
+          <div class="span-2"><label for="nNota">Nota (opcional)</label><textarea id="nNota" name="nota" rows="2"></textarea></div>
+        </div>
+        <p class="form-error" id="nuevaError" role="alert" hidden>Complete todos los campos obligatorios.</p>
+        <div class="btn-row">
+          <button class="btn btn-wa" type="submit">Guardar cotización</button>
+          <button class="btn btn-ghost" type="button" id="btnCancelarNueva">Cancelar</button>
+        </div>
+      </form>
+
+      <div class="table-wrap admin-table-wrap">
+        <table class="admin-table">
+          <caption class="sr-only">Lista de cotizaciones</caption>
+          <thead>
+            <tr>
+              <th scope="col">Fecha</th>
+              <th scope="col">Cliente</th>
+              <th scope="col">Vehículo</th>
+              <th scope="col">Necesita</th>
+              <th scope="col">Ciudad</th>
+              <th scope="col">Origen</th>
+              <th scope="col">Estado</th>
+              <th scope="col">Nota</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tablaCotizaciones"></tbody>
+          <tfoot>
+            <tr><td colspan="9" id="pieTabla">0 cotizaciones</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="empty" id="vacio" hidden>No hay cotizaciones para mostrar.</p>
+    </section>
+  </main>
+
+  <script src="js/cotizaciones.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

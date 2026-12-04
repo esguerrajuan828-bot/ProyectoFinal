@@ -1,0 +1,9 @@
+{
+  "name": "md-lujos-accesorios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pagina web de M&D Lujos y Accesorios (Cali) - version local",
+  "scripts": {
+    "start": "npx --yes serve -l 5500 ."
+  }
+}

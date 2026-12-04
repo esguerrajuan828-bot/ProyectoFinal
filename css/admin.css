@@ -1,0 +1,353 @@
+/* =========================================================
+   admin.css — Estilos del panel de cotizaciones
+   (se carga después de styles.css)
+   ========================================================= */
+
+body.admin {
+  background: var(--gris-claro);
+  min-height: 100vh;
+}
+
+.admin-header-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.admin-main {
+  padding-block: 2.5rem 4rem;
+  width: min(100% - 2rem, 1440px);
+}
+
+.admin-table td[data-label="Fecha"] {
+  font-size: 0.9rem;
+  min-width: 110px;
+}
+
+/* Ingreso */
+.login-card {
+  max-width: 460px;
+  margin: 3rem auto;
+  background: var(--blanco);
+  padding: 2.25rem;
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+  border-top: 6px solid var(--amarillo);
+}
+
+.login-card h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.login-logo {
+  width: min(100%, 260px);
+  height: auto;
+  margin: 0 auto 1.25rem;
+}
+
+.login-card > p {
+  color: var(--texto-suave);
+  margin-bottom: 1.5rem;
+}
+
+.login-card .login-note {
+  font-size: 0.95rem;
+  margin: 1.25rem 0 0;
+}
+
+.admin-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.admin-form label {
+  font-weight: 800;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.admin-form textarea {
+  min-height: auto;
+  resize: vertical;
+}
+
+/* Barra superior del panel */
+.panel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.panel-top h1 {
+  font-size: 2.25rem;
+}
+
+/* Contadores / filtros */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 1rem 1.25rem;
+  background: var(--blanco);
+  border: 3px solid transparent;
+  border-left: 8px solid var(--negro);
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--texto);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  text-align: left;
+}
+
+.stat:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.stat.is-active {
+  border-top-color: var(--negro);
+  border-right-color: var(--negro);
+  border-bottom-color: var(--negro);
+  background: #fffbea;
+}
+
+.stat-num {
+  font-size: 2.25rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.stat-pend { border-left-color: var(--amarillo); }
+.stat-cont { border-left-color: #2563eb; }
+.stat-cerr { border-left-color: var(--verde-wa); }
+
+.search-row input {
+  width: 100%;
+  min-height: 56px;
+  padding: 0.75rem 1rem;
+  font-family: inherit;
+  font-size: 1.15rem;
+  border: 2px solid #9a9a94;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+/* Formulario nuevo */
+.new-form {
+  background: var(--blanco);
+  padding: 1.75rem;
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+  margin-bottom: 1.5rem;
+  border-top: 6px solid var(--verde-wa);
+}
+
+.new-form h2 {
+  font-size: 1.6rem;
+}
+
+.new-form > p {
+  color: var(--texto-suave);
+}
+
+.new-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-block: 0.5rem;
+}
+
+.span-2 {
+  grid-column: span 2;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--negro);
+  color: var(--negro);
+}
+
+.btn-ghost:hover {
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.btn-danger {
+  background: var(--blanco);
+  color: var(--rojo);
+  border-color: var(--rojo);
+}
+
+.btn-danger:hover {
+  background: var(--rojo);
+  color: var(--blanco);
+}
+
+.btn.is-saved {
+  background: var(--verde-wa);
+  color: var(--blanco);
+}
+
+/* Tabla */
+.admin-table-wrap {
+  background: var(--blanco);
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.admin-table thead th {
+  background: var(--negro);
+  color: var(--amarillo);
+  text-align: left;
+  padding: 0.85rem;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.admin-table thead th:first-child { border-top-left-radius: 16px; }
+.admin-table thead th:last-child { border-top-right-radius: 16px; }
+
+.admin-table tbody th,
+.admin-table tbody td {
+  padding: 0.85rem;
+  border-bottom: 1px solid var(--gris-borde);
+  text-align: left;
+  vertical-align: top;
+}
+
+.admin-table tbody tr {
+  border-left: 6px solid transparent;
+}
+
+.admin-table tr.estado-pendiente { border-left-color: var(--amarillo); }
+.admin-table tr.estado-contactado { border-left-color: #2563eb; }
+.admin-table tr.estado-cerrado { border-left-color: var(--verde-wa); background: #f6fbf7; }
+
+.estado-select,
+.nota-input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem;
+  border: 2px solid #9a9a94;
+  border-radius: 8px;
+  background: var(--blanco);
+}
+
+.estado-select {
+  min-height: 46px;
+  min-width: 150px;
+  font-weight: 700;
+}
+
+.nota-input {
+  min-width: 160px;
+  resize: vertical;
+}
+
+.acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 130px;
+}
+
+.admin-table tfoot td {
+  padding: 0.85rem;
+  color: var(--texto-suave);
+}
+
+.empty {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 2rem;
+  color: var(--texto-suave);
+}
+
+/* Responsive del panel */
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .new-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Tabla como tarjetas */
+  .admin-table thead {
+    display: none;
+  }
+
+  .admin-table,
+  .admin-table tbody,
+  .admin-table tr,
+  .admin-table tbody th,
+  .admin-table tbody td,
+  .admin-table tfoot td {
+    display: block;
+    width: 100%;
+  }
+
+  .admin-table tbody tr {
+    border: 2px solid var(--gris-borde);
+    border-left-width: 8px;
+    border-radius: 12px;
+    margin: 1rem;
+    width: auto;
+    padding: 0.5rem;
+  }
+
+  .admin-table tbody th,
+  .admin-table tbody td {
+    border: none;
+    padding: 0.4rem 0.5rem;
+  }
+
+  .admin-table tbody [data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+  }
+
+  .acciones {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 560px) {
+  .new-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .span-2 {
+    grid-column: auto;
+  }
+
+  .admin-header-actions .btn-outline-light {
+    display: none;
+  }
+}
